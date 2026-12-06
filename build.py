@@ -11,7 +11,7 @@ os.makedirs(OUT + "/images", exist_ok=True)
 
 NAV = [("index.html","דף הבית"),("story.html","הסיפור שלי"),("mishkan.html","המשכן"),
        ("spaces","המרחבים שלי"),("events.html","אירועים ומפגשים"),("contact.html","יצירת קשר")]
-SPACES = [("kol-hanshama.html","קול הנשמה"),("derech-haahava.html","דרך האהבה"),
+SPACES = [("livui.html","קול הנשמה"),("kol-hanshama.html","צלילים ותדרים מרפאים"),("derech-haahava.html","דרך האהבה"),
           ("bechazara-leahava.html","בחזרה לאהבה"),("veahavat-lach.html","ואהבת לך")]
 
 def slot(name, label, ratio="4/3", cls=""):
@@ -67,7 +67,7 @@ def page(fn, title, desc, body, active):
 <p class="ftr-soc"><a href="https://wa.me/972503854445" target="_blank" rel="noopener">וואטסאפ</a><a href="https://www.instagram.com/meiravmaor/" target="_blank" rel="noopener">אינסטגרם</a><a href="https://www.facebook.com/merimaor" target="_blank" rel="noopener">פייסבוק</a></p>
 <p class="ftr-contact"><a href="tel:+972503854445" dir="ltr">050-385-4445</a></p></div>
 <nav aria-label="האתר"><h4>האתר</h4><a href="index.html">דף הבית</a><a href="story.html">הסיפור שלי</a><a href="mishkan.html">המשכן</a><a href="events.html">אירועים ומפגשים</a><a href="contact.html">יצירת קשר</a></nav>
-<nav aria-label="המרחבים"><h4>המרחבים</h4><a href="kol-hanshama.html">קול הנשמה</a><a href="derech-haahava.html">דרך האהבה</a><a href="bechazara-leahava.html">בחזרה לאהבה</a><a href="veahavat-lach.html">ואהבת לך</a></nav>
+<nav aria-label="המרחבים"><h4>המרחבים</h4><a href="livui.html">קול הנשמה</a><a href="kol-hanshama.html">צלילים ותדרים מרפאים</a><a href="derech-haahava.html">דרך האהבה</a><a href="bechazara-leahava.html">בחזרה לאהבה</a><a href="veahavat-lach.html">ואהבת לך</a></nav>
 </div><div class="wrap ftr-bot"><span>כל הזכויות שמורות למירב מאור</span><a href="privacy.html">מדיניות פרטיות</a></div></footer>
 <dialog class="regdlg" id="regdlg"><form class="form" method="dialog" id="reg-form">
 <button type="button" class="regx" aria-label="סגירה">×</button>
@@ -101,6 +101,7 @@ def bullets(items): return "<ul class='ticks'>" + "".join(f"<li>{i}</li>" for i 
 import json, html as _html
 REG = {
  "קול הנשמה":     [{"label": "[שם האפשרות]", "price": "", "url": ""}],
+ "צלילים ותדרים מרפאים": [{"label": "[שם האפשרות]", "price": "", "url": ""}],
  "דרך האהבה":     [{"label": "[שם האפשרות]", "price": "", "url": ""}],
  "בחזרה לאהבה":   [{"label": "[שם האפשרות]", "price": "", "url": ""}],
  "ואהבת לך":      [{"label": "[שם האפשרות]", "price": "", "url": ""}],
@@ -134,7 +135,7 @@ pages = {}
 
 # ---------------- HOME ----------------
 gates = [("kol-hanshama.html","צלילים ותדרים מרפאים ✨","מסע בצלילים ובתדרים מרפאים, רייקי ורפואות שמאניות עתיקות, לניקוי אנרגטי עמוק ולאיזון הגוף, הנפש והתודעה.","gate-kol.jpg","צלילים וכלי נגינה"),
- ("","קול הנשמה<span class=\"h3-sub\">ליווי והכוונה רוחנית</span>","תהליכי התעוררות, שינוי תודעתי, השתחררות מדפוסים ובחירה בדרך חדשה.","gate-livui.jpg","ליווי רוחני"),
+ ("livui.html","קול הנשמה ✨🤍<span class=\"h3-sub\">ליווי והכוונה רוחנית</span>","תהליכי התעוררות, שינוי תודעתי, השתחררות מדפוסים ובחירה בדרך חדשה.","gate-livui.jpg","ליווי רוחני"),
  ("veahavat-lach.html","ואהבת לך","מסע ההיזכרות של הנשמה. הספר שלך.","gate-veahavat.jpg","מסע הנשמה"),
  ("","הביתה אל האישה שאת","מסע ההיזכרות של הנקבה.","gate-haisha.jpg","מסע נשי"),
  ("bechazara-leahava.html","בחזרה לאהבה","ליווי ואימון זוגי, חיבור מחודש ואהבה בזוגיות.","gate-bechazara.jpg","זוגיות וחיבור"),
@@ -215,9 +216,15 @@ pages["mishkan.html"] = ("המשכן", "המשכן: המרחב ברעננה, ה�
 ''')
 
 # ---------------- SPACES ----------------
-pages["kol-hanshama.html"] = ("קול הנשמה", "קול הנשמה: סאונד הילינג, מעגלי שירה, קערות קריסטל וגונג. כשהמילים נחות, הצלילים מדברים.", "kol-hanshama.html",
- space_page("", "קול הנשמה", "כשהמילים נחות, הצלילים מדברים",
- "יש דברים שהמילים לא תמיד יודעות לומר. דרך הצליל, הנשימה, הקול והשקט, אנחנו יכולים להקשיב פנימה ולפגוש מקומות בתוכנו שמבקשים תשומת לב. קול הנשמה הוא מרחב של צלילים מרפאים, מעגלי שירה, עבודה קולית ומסעות חווייתיים המשלבים הקשבה, נוכחות וחיבור פנימי.",
+pages["livui.html"] = ("קול הנשמה", "קול הנשמה: ליווי והכוונה רוחנית. תהליכי התעוררות, שינוי תודעתי, השתחררות מדפוסים ובחירה בדרך חדשה.", "livui.html",
+ space_page("", "קול הנשמה", "ליווי והכוונה רוחנית",
+ "מתחת לכל התפקידים, האמונות והסיפורים שאספנו בדרך, נמצאת המהות האמיתית שלנו. קול הנשמה הוא ליווי והכוונה רוחנית בתהליכי התעוררות, שינוי תודעתי, השתחררות מדפוסים ובחירה בדרך חדשה: לצאת מהאוטומט, להשתחרר מתבניות ישנות, להרחיב את התודעה ולבחור בחיים מתוך חופש, מודעות ואהבה.",
+ ["תהליכי התעוררות","שינוי תודעתי","השתחררות מדפוסים ומתבניות ישנות","בחירה בדרך חדשה"], "מה כולל הליווי", '<p class="draft">[יושלם: תיאור מלא של הליווי, איך הוא מתנהל ולמי הוא מתאים.]</p>',
+ [("gate-livui.jpg","מירב בטבע"),("livui-1.jpg","ליווי אישי"),("livui-2.jpg","תמונה מהטבע"),("livui-3.jpg","מפגש"),("livui-4.jpg","רגע של שקט")]))
+
+pages["kol-hanshama.html"] = ("צלילים ותדרים מרפאים", "צלילים ותדרים מרפאים: סאונד הילינג, מעגלי שירה, קערות קריסטל וגונג. כשהמילים נחות, הצלילים מדברים.", "kol-hanshama.html",
+ space_page("", "צלילים ותדרים מרפאים", "כשהמילים נחות, הצלילים מדברים",
+ "יש דברים שהמילים לא תמיד יודעות לומר. דרך הצליל, הנשימה, הקול והשקט, אנחנו יכולים להקשיב פנימה ולפגוש מקומות בתוכנו שמבקשים תשומת לב. המרחב הזה הוא מרחב של צלילים מרפאים, מעגלי שירה, עבודה קולית ומסעות חווייתיים המשלבים הקשבה, נוכחות וחיבור פנימי.",
  ["סאונד הילינג","מעגלי שירה ושירה שמאנית","עבודה קולית וביטוי דרך הקול","קערות קריסטל, קערות טיבטיות, גונג וכלי נגינה נוספים","מסעות בצלילים ובתדרים","מפגשים קבוצתיים ואישיים, בהתאם לשירותים המוצעים"], "מה כולל המרחב", "",
  [("kol-hero.jpg","מירב עם קערות/גונג"),("kol-1.jpg","כלי נגינה"),("kol-2.jpg","מעגל שירה"),("kol-3.jpg","קערות קריסטל"),("kol-4.jpg","גונג")]))
 
@@ -242,7 +249,7 @@ pages["veahavat-lach.html"] = ("ואהבת לך", "ואהבת לך: מסע נש�
  [("veahavat-hero.jpg","תמונה נשית רגישה ומכובדת"),("veahavat-1.jpg","תמונה"),("veahavat-2.jpg","תמונה"),("veahavat-3.jpg","תמונה"),("veahavat-4.jpg","תמונה")]))
 
 # ---------------- EVENTS ----------------
-spaces_filter = ["הכול","קול הנשמה","המשכן","דרך האהבה","בחזרה לאהבה","ואהבת לך","ריטריטים וטקסים"]
+spaces_filter = ["הכול","קול הנשמה","צלילים ותדרים מרפאים","המשכן","דרך האהבה","בחזרה לאהבה","ואהבת לך","ריטריטים וטקסים"]
 pills = "".join(f'<button class="pill{" on" if i==0 else ""}">{s}</button>' for i,s in enumerate(spaces_filter))
 evs = "".join(f'''<article class="ev">{slot(f"event-{i}.jpg","תמונת אירוע","16/10")}<p class="tag">{spaces_filter[1+(i%6)] if False else "מרחב"}</p><h3>שם האירוע</h3><p class="muted">תאריך · שעה · מיקום · מחיר</p><p>תיאור קצר של האירוע.</p><a class="btn small" href="contact.html">הרשמה / פנייה</a></article>''' for i in range(1,7))
 pages["events.html"] = ("אירועים ומפגשים", "לוח האירועים והמפגשים: סדנאות, מעגלי שירה, מפגשי היכרות, תהליכים לנשים וזוגות וריטריטים.", "events.html", f'''
@@ -259,7 +266,7 @@ pages["contact.html"] = ("יצירת קשר", "בואו ניפגש: טופס פ�
 <form class="form" id="contact-form" method="post" action="#" data-todo="form-endpoint">
 <label>שם<input name="name" required autocomplete="name"></label>
 <label>דוא״ל או טלפון<input name="contact" required autocomplete="email"></label>
-<label>נושא הפנייה<select name="topic"><option>קול הנשמה</option><option>דרך האהבה</option><option>בחזרה לאהבה</option><option>ואהבת לך</option><option>המשכן</option><option>אחר</option></select></label>
+<label>נושא הפנייה<select name="topic"><option>קול הנשמה</option><option>צלילים ותדרים מרפאים</option><option>דרך האהבה</option><option>בחזרה לאהבה</option><option>ואהבת לך</option><option>המשכן</option><option>אחר</option></select></label>
 <label>הודעה<textarea name="message" rows="5"></textarea></label>
 <label class="chk"><input type="checkbox" required><span>אני מסכים/ה לשימוש בפרטיי ליצירת קשר, בהתאם ל<a href="privacy.html">מדיניות הפרטיות</a>.</span></label>
 <button class="btn" type="submit">שליחה</button>

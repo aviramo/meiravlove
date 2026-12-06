@@ -32,7 +32,7 @@ Published with GitHub Pages from the `main` branch (https://aviramo.github.io/me
 - Never promise medical healing or certain results. Show credentials and testimonials only if the owner approved them, and participants' photos only with their consent.
 - Don't invent dates, prices, event details, testimonials or addresses. Placeholders are marked in yellow (`.draft`) or as sample cards.
 - The contact details published on the site are the phone number and the WhatsApp, Instagram and Facebook links in the footer. **The owner's email is deliberately not on the site.** Don't publish new personal details without being asked.
-- Names: the four spaces are קול הנשמה, דרך האהבה, בחזרה לאהבה, ואהבת לך; the physical space is המשכן (Raanana). Final naming and WhatsApp group structure are still open, so don't fix them on the site.
+- Names: the spaces are קול הנשמה (ליווי והכוונה רוחנית, page livui.html), צלילים ותדרים מרפאים (sound healing, page kol-hanshama.html; renamed by the owner Dec 2026), דרך האהבה, בחזרה לאהבה, ואהבת לך; the physical space is המשכן (Raanana). Final naming and WhatsApp group structure are still open, so don't fix them on the site.
 
 ## Known open items
 
