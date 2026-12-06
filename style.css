@@ -271,8 +271,8 @@ div.card:hover{transform:none}
 .intro .home-tag{margin:.9em 0 1.4em}
 .intro .home-tag::before{content:"";display:block;width:64px;height:2px;margin:0 auto .9em;background:var(--gold);border-radius:2px}
 .card h3 .h3-sub{display:block;font-size:var(--t3);font-weight:500;color:var(--rose-d);margin-top:.25em}
-.logo-heart{color:#8e1b3a}
-.logo small{color:#8e1b3a}
+.logo-heart{color:#9e2a4b}
+.logo small{color:#9e2a4b}
 .ftr{background:linear-gradient(160deg,#c08d14,#8c5f07)}.ftr,.ftr a{color:#fff8e1}
 
 strong,b{color:var(--rose-d);font-weight:700}
