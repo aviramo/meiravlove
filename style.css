@@ -283,3 +283,5 @@ body::after{left:-6px;transform:scaleX(-1);animation-delay:-4s}
 @media(max-width:860px){body::before,body::after{width:34px;background-size:34px 128px;opacity:.7}body::before{right:-10px}body::after{left:-10px}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
 strong,b{color:var(--rose-d);font-weight:700}
+/* wine-rose accent for the small lines above titles (owner, Dec 2026) */
+.kicker,.intro .kicker,.home-tag,.card h3 .h3-sub{color:#9e2a4b}
