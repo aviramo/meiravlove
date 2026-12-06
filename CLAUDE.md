@@ -16,7 +16,7 @@ Published with GitHub Pages from the `main` branch (https://aviramo.github.io/me
 
 ## Design rules (decided with the owner, keep them)
 
-- Look: warm and soft, white background, text and emphasis in gold (body text dark gold for readability), wine-rose as the second color (header tagline and heart, the small kicker lines and card sub-titles), and a little green: evergreen vines on the page sides; no bright pink (owner, Dec 2026), arches/rings/waves. Image frames use varied organic shapes (egg, petal, blob, capsule, circle); never the same silhouette twice in a row and no flat bottoms.
+- Look: warm and soft, white background, text and emphasis in gold (body text dark gold for readability), wine-rose as the second color (header tagline and heart, the small kicker lines and card sub-titles); no green decorations on the sides (tried and removed), no bright pink (owner, Dec 2026), arches/rings/waves. Image frames use varied organic shapes (egg, petal, blob, capsule, circle); never the same silhouette twice in a row and no flat bottoms.
 - **Exactly four text sizes** site-wide: `--t1` (main title), `--t2` (section titles), `--t3` (sub-titles, lead), `--t4` (everything else). Do not add other `font-size` values.
 - Buttons are always horizontally centered in their block, on every page.
 - On inner pages the `h1` starts at the same height on every page, with clear space below the floating header. The small "kicker" line hangs above the `h1`.
