@@ -277,4 +277,5 @@ div.card:hover{transform:none}
 
 strong,b{color:var(--rose-d);font-weight:700}
 /* wine-rose accent for the small lines above titles (owner, Dec 2026) */
-.kicker,.intro .kicker,.home-tag,.card h3 .h3-sub{color:#9e2a4b}
+.kicker,.intro .kicker,.home-tag{color:#9e2a4b}
+.card h3 .h3-sub{color:inherit}
