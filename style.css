@@ -1,5 +1,5 @@
 /* Crisp white + bright gold; pink only for the header tagline. Arches (doorways home), rings (sound), waves (breath). */
-:root{--bg:#ffffff;--blush:#fdf8ec;--peach:#f8e7b8;--rose:#d9a521;--rose-d:#a8740a;--plum:#9a6b06;--mauve:#b07d0c;--gold:#e0b12a;--sage:#e3c06a;--ink:#4a3912;--line:#f0e2bd;
+:root{--bg:#ffffff;--blush:#fffbf3;--peach:#f8e7b8;--rose:#d9a521;--rose-d:#a8740a;--plum:#9a6b06;--mauve:#b07d0c;--gold:#e0b12a;--sage:#e3c06a;--ink:#4a3912;--line:#f0e2bd;
  --serif:"Frank Ruhl Libre",Bellefair,serif;--hand:"Amatic SC",cursive;--sans:Assistant,Heebo,system-ui,sans-serif}
 /* exactly four text sizes site-wide */
 :root{--t1:clamp(3.2rem,8vw,5.6rem);--t2:clamp(2.3rem,5vw,3.2rem);--t3:clamp(1.55rem,3vw,1.9rem);--t4:1.3rem}
@@ -78,8 +78,8 @@ p{margin-bottom:1em}a{color:var(--rose-d)}
 /* sections + wave edges */
 .sec{padding:84px 0;position:relative}.sec.alt{background:var(--blush);padding:110px 0}
 .sec.alt::before,.sec.alt::after{content:"";position:absolute;left:0;right:0;height:46px;background-size:100% 100%;background-repeat:no-repeat}
-.sec.alt::before{top:-1px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 0h1200v8C1000 52 800 -10 600 20S200 50 0 6z' fill='%23fcf4ef'/%3E%3C/svg%3E")}
-.sec.alt::after{bottom:-1px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 46h1200V38C1000 -6 800 56 600 26S200 -4 0 40z' fill='%23fcf4ef'/%3E%3C/svg%3E")}
+.sec.alt::before{top:-1px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 0h1200v8C1000 52 800 -10 600 20S200 50 0 6z' fill='%23ffffff'/%3E%3C/svg%3E")}
+.sec.alt::after{bottom:-1px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 46' preserveAspectRatio='none'%3E%3Cpath d='M0 46h1200V38C1000 -6 800 56 600 26S200 -4 0 40z' fill='%23ffffff'/%3E%3C/svg%3E")}
 .page-hd{padding:76px 0 16px;text-align:center;background:radial-gradient(ellipse 70% 100% at 50% 0,rgba(244,227,191,.7),rgba(244,227,191,0) 100%)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
@@ -157,8 +157,8 @@ body:not(.home) main{padding-top:100px}
 .vslot .slot-ph{inset:0;border:0;border-radius:0;padding-top:var(--hdr-h)}
 .vslot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}.vslot video.on{opacity:1}
 .vslot::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(92,67,24,.18),transparent 28%,transparent 70%,rgba(92,67,24,.14))}
-.vhero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 56' preserveAspectRatio='none'%3E%3Cpath d='M0 56h1200V30C1000 -6 800 60 600 28S200 -2 0 34z' fill='%23fcf4ef'/%3E%3C/svg%3E") center/100% 100% no-repeat}
-.intro{padding:40px 0 90px;background:linear-gradient(180deg,#ffffff 0%,#f9efdc 55%,#ffffff 100%)}
+.vhero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:56px;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 56' preserveAspectRatio='none'%3E%3Cpath d='M0 56h1200V30C1000 -6 800 60 600 28S200 -2 0 34z' fill='%23ffffff'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.intro{padding:40px 0 90px;background:#ffffff}
 .intro .cta{justify-content:center}.intro .lead{margin-bottom:1em}
 @media(max-width:1080px){:root{--hdr-h:100px}.vslot{height:clamp(480px,82svh,760px)}.intro{padding:28px 0 64px}}
 /* gates: big, bold titles. Two columns on desktop, image beside text */
