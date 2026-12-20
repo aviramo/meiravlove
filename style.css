@@ -289,3 +289,10 @@ strong,b{color:var(--rose-d);font-weight:700}
 .card h3 .h3-sub{color:var(--ink);font-family:var(--sans);font-size:var(--t4);font-weight:400;margin:.5em 0 0}
 .card h3:has(.h3-sub)+p{margin-top:.2em}
 .home-close .hc-en{white-space:nowrap;font-weight:400;letter-spacing:-.01em}
+/* tighter, flowing text (owner, Dec 2026) */
+body{line-height:1.6}
+.intro p:not([class]){line-height:1.6;margin-bottom:.8em}
+.card p{line-height:1.5;margin-top:0}
+.card h3 .h3-sub{line-height:1.5;margin:.35em 0 0}
+.card h3{margin-bottom:0}
+.card .more{margin-top:.6em;display:inline-block}
