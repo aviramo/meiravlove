@@ -329,3 +329,4 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 @media(max-width:860px){.kinds{grid-template-columns:1fr;gap:20px}}
 .kind .kind-quote{font-style:italic;color:var(--mauve);margin-bottom:.9em}
 .kind .kind-img{display:block;width:100%;height:auto;border-radius:20px;margin:0 0 18px}
+.cap-fig{margin:0}.cap-fig figcaption{text-align:center;margin-top:12px;font-weight:600;color:#9e2a4b}

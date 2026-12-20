@@ -242,7 +242,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p>רפואת צלילים עתיקה, בחוויה שכל אחת ואחד יכולים להתחבר אליה.</p>
 <p><b>לא צריך ניסיון, רק להגיע, לשכב, להרפות ולהיות 🌿</b></p>
 </div>
-{slot("kol-1.jpg", "כלי נגינה", "4/5")}
+<figure class="cap-fig">{slot("kol-1.jpg", "סשן קבוצתי", "4/5")}<figcaption>סשן קבוצתי</figcaption></figure>
 </div></section>
 <section class="sec"><div class="wrap"><h2 class="c">אפשרויות המפגש</h2>
 <div class="kinds">
