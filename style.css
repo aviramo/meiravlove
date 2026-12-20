@@ -285,3 +285,5 @@ strong,b{color:var(--rose-d);font-weight:700}
 /* emoji after a card title hangs outside so the title stays centered */
 .card h3 .spark{position:absolute;margin-inline-start:.15em}
 .card h3 .h3-sub{margin:.2em 0 .5em;line-height:1.3}
+/* card sub-line reads with the description: same color and size (owner, Dec 2026) */
+.card h3 .h3-sub{color:var(--ink);font-family:var(--sans);font-size:var(--t4);font-weight:400;margin:.5em 0 0}
