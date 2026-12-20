@@ -112,7 +112,7 @@ def reg_block(name):
 <p>רוצים להצטרף? אפשר להירשם ולשלם כאן, בכמה צעדים קצרים.</p>
 <p class="cta"><button class="btn" type="button" data-reg="{_html.escape(name)}" data-opts="{_html.escape(opts)}">להרשמה</button></p></div></section>'''
 
-def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב", pre=""):
+def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב", pre="", gallery=None, gallery_top=""):
     body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], kicker) + pre
     body += f'''<section class="sec"><div class="wrap two">
 <div><h2>על המרחב</h2><p>{intro}</p><h3>{heading}</h3>{bullets(items)}{extra}</div>
@@ -120,7 +120,7 @@ def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", k
 </div></section>
 {reg_block(name)}
 <section class="sec alt"><div class="wrap"><h2>גלריה</h2>
-<div class="grid3">{slot(imgs[2][0], imgs[2][1], "1/1")}{slot(imgs[3][0], imgs[3][1], "1/1")}{slot(imgs[4][0], imgs[4][1], "1/1")}</div>
+{gallery_top}<div class="grid3">{"".join(slot(f, l, "1/1") for f,l in (gallery or imgs[2:5]))}</div>
 <p class="muted">מקום לתמונות ולסרטונים מהמפגשים. תמונות משתתפים יפורסמו רק בהסכמתם.</p></div></section>
 <section class="sec"><div class="wrap narrow"><h2>שאלות נפוצות</h2>
 <details><summary>למי זה מתאים?</summary><p>[יושלם: למי המרחב מיועד ומה לא צריך להביא איתכם.]</p></details>
@@ -264,7 +264,7 @@ pages["derech-haahava.html"] = ("דרך האהבה", "דרך האהבה: מפג�
  space_page("", "דרך האהבה", "הדרך לחיבור מתחילה בתוכנו",
  "דרך האהבה היא מרחב לפנויים ולפנויות המבקשים להכיר, להתפתח, לפתוח את הלב וליצור חיבורים משמעותיים. הוא משלב בין היכרות עם אחרים לבין היכרות עמוקה יותר עם עצמנו. המרחב אינו רק שירות היכרויות אלא גם מרחב של התפתחות וקהילה.",
  ["מפגשי היכרות לפנויים ולפנויות","יצירת חיבורים והיכרויות","סדנאות בנושא אהבה, קשר ותקשורת","תהליכי התפתחות אישית בהקשר של זוגיות","מפגשי קהילה וחוויות משותפות","תוכן מעשי על גבולות, תקשורת והיכרות עצמית"], "מה כולל המרחב", "",
- [("derech-hero.jpg","מפגש חם של אנשים"),("derech-1.jpg","חיבור וקשר"),("derech-2.jpg","סדנה"),("derech-3.jpg","מעגל"),("derech-4.jpg","קהילה")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/derech-video.mp4" poster="images/derech-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>'))
+ [("derech-hero.jpg","מפגש חם של אנשים"),("derech-1.jpg","חיבור וקשר"),("derech-2.jpg","סדנה"),("derech-3.jpg","מעגל"),("derech-4.jpg","קהילה")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/derech-video.mp4" poster="images/derech-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>', gallery=[("derech-g%d.jpg" % i, "מהמפגשים") for i in range(1,6)]+[("derech-2.jpg","מעגל")]))
 
 pages["bechazara-leahava.html"] = ("בחזרה לאהבה", "בחזרה לאהבה: ליווי ואימון זוגי, תקשורת, אינטימיות וסדנאות לזוגות.", "bechazara-leahava.html",
  space_page("", "בחזרה לאהבה", "למצוא מחדש את הדרך זה אל זו",
@@ -282,7 +282,7 @@ pages["veahavat-lach.html"] = ("ואהבת לך", "ואהבת לך, המרחב �
   "<b>טקסים שמאניים ומסעות נשיים</b>"],
  "מה יש במרחב הנשי",
  '<div class="soon"><p class="kicker">הקרוב</p><h3>חגיגת לבנה מלאה יחד</h3><p dir="ltr">Full Moon Celebration</p><p class="draft">[יושלם: תאריך, שעה ומקום]</p></div>',
- [("veahavat-hero.jpg","תמונה נשית"),("veahavat-1.jpg","מעגל נשים"),("veahavat-2.jpg","בת מצווה (מקום לסרטון)"),("veahavat-3.jpg","ריטריט"),("veahavat-4.jpg","טקס")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/veahavat-video.mp4" poster="images/veahavat-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>'))
+ [("veahavat-hero.jpg","תמונה נשית"),("veahavat-1.jpg","מעגל נשים"),("veahavat-2.jpg","בת מצווה (מקום לסרטון)"),("veahavat-3.jpg","ריטריט"),("veahavat-4.jpg","טקס")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/veahavat-video.mp4" poster="images/veahavat-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>', gallery=[("veahavat-g%d.jpg" % i, "מהמרחב הנשי") for i in range(1,8)]+[("veahavat-3.jpg","מעגל נשים"),("veahavat-4.jpg","מעגל נשים")], gallery_top='<div class="gal-video"><video src="images/veahavat-circle.mp4" poster="images/veahavat-circle-poster.jpg" controls playsinline preload="metadata"></video><p class="vid-hint">מעגל נשים</p></div>'))
 
 # ---------------- EVENTS ----------------
 spaces_filter = ["הכול","קול הנשמה","ליווי והכוונה רוחנית","המשכן","דרך האהבה","בחזרה לאהבה","ואהבת לך","ריטריטים וטקסים"]
