@@ -252,7 +252,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 </div></div></section>
 <section class="sec alt"><div class="wrap narrow c kol-info">
 <p class="kol-where">📍 רעננה</p>
-<h2>מוזמנים להעניק לעצמכםן שעה וחצי של מנוחה והתחדשות</h2>
+<h2>מוזמנים להעניק לעצמכםן זמן של מנוחה והתחדשות</h2>
 <p>לפרטים ותיאום, שלחו לי הודעה 🤍</p>
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לשליחת הודעה בוואטסאפ</a></p>
 </div></section>
