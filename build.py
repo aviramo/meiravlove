@@ -244,9 +244,14 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 </div>
 {slot("kol-1.jpg", "כלי נגינה", "4/5")}
 </div></section>
+<section class="sec"><div class="wrap"><h2 class="c">אפשרויות המפגש</h2>
+<div class="kinds">
+<div class="kind"><h3>מפגש אישי</h3><p class="kind-sub">אחד על אחד</p><p>מסע צלילים אישי, כולו בשבילך, בקצב שלך ובהתאם למה שאת או אתה צריכים באותו רגע.</p></div>
+<div class="kind"><h3>מקדש הלב 🤍</h3><p class="kind-sub">לזוגות</p><p>טקס זוגי לפתיחת הלב, העמקת החיבור והקרבה. נפתח בטקס קקאו, ונמשיך במסע של צלילים חיים, תדרים מרפאים, שירת נשמה ורייקי עדין.</p><p class="kind-note">משך המפגש: שעה וחצי עד שעתיים</p></div>
+<div class="kind"><h3>קבוצות קטנות</h3><p class="kind-sub">10 עד 15 משתתפים</p><p>מסע צלילים משותף במעגל אינטימי, שבו כל אחת ואחד מקבלים מקום להרפות, לנוח ולהתחדש.</p></div>
+</div></div></section>
 <section class="sec alt"><div class="wrap narrow c kol-info">
 <p class="kol-where">📍 רעננה</p>
-<p class="kol-kinds">מפגשים אישיים | זוגיים | קבוצתיים</p>
 <h2>מוזמנים להעניק לעצמכםן שעה וחצי של מנוחה והתחדשות</h2>
 <p>לפרטים ותיאום, שלחו לי הודעה 🤍</p>
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לשליחת הודעה בוואטסאפ</a></p>

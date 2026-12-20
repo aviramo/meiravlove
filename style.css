@@ -320,3 +320,10 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .kol-info p{margin:0 0 .5em}
 .kol-info .kol-where,.kol-info .kol-kinds{font-weight:600;color:var(--rose-d)}
 .kol-info h2{margin:.6em 0 .4em}
+.kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:8px}
+.kind{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px 24px;text-align:center;box-shadow:0 10px 30px rgba(156,116,37,.08)}
+.kind h3{margin:0;color:var(--plum)}
+.kind .kind-sub{margin:.2em 0 .8em;color:#9e2a4b;font-weight:600}
+.kind p{margin:0 0 .6em}
+.kind .kind-note{color:var(--rose-d);font-weight:600;margin-top:.8em}
+@media(max-width:860px){.kinds{grid-template-columns:1fr;gap:20px}}
