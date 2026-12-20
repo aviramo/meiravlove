@@ -386,3 +386,4 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .kol-after-hero{padding-top:12px!important}
 .kol-hero h1{font-size:min(calc(var(--t1)*1.9),20vw);white-space:nowrap}
 @media(min-width:861px){.kol-hero{padding-top:70px!important}.kol-hero h1{font-size:calc(var(--t1)*1.5)}}
+.vcell figcaption small{display:block;font-weight:400;color:var(--ink);margin-top:4px;line-height:1.5}
