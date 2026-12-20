@@ -327,3 +327,4 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .kind p{margin:0 0 .6em}
 .kind .kind-note{color:var(--rose-d);font-weight:600;margin-top:.8em}
 @media(max-width:860px){.kinds{grid-template-columns:1fr;gap:20px}}
+.kind .kind-quote{font-style:italic;color:var(--mauve);margin-bottom:.9em}
