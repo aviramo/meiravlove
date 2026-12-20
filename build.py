@@ -231,7 +231,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לפרטים ותיאום</a></p></div>
 <div class="hero-vid"><video src="images/kol-hero.mp4" poster="images/kol-hero-poster.jpg" autoplay muted loop playsinline preload="auto" onclick="this.muted=!this.muted" title="לחיצה להפעלת הקול"></video><p class="vid-hint">לחיצה על הסרטון מפעילה את הקול 🔈</p></div>
 </div></section>
-<section class="sec"><div class="wrap two">
+<section class="sec kol-after-hero"><div class="wrap two">
 <div class="kol-text">
 <h2>מתי הפעם האחרונה שבאמת הרשיתם לעצמכםן לעצור הכול ולנוח?</h2>
 <p class="lead">בתוך כל המעמסה של חיי היום יום.</p>

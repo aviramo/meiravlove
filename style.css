@@ -372,3 +372,5 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .vcell:nth-child(3) video{border-radius:var(--blob)}
 @media(max-width:860px){.vgrid{grid-template-columns:1fr;max-width:340px;margin-inline:auto;gap:26px}.vcell:last-child{grid-column:auto;max-width:none}
 .vcell:nth-child(1) video{border-radius:var(--egg)}.vcell:nth-child(2) video{border-radius:var(--petal)}.vcell:nth-child(3) video{border-radius:var(--blob)}}
+.hero:has(.hero-vid){padding-bottom:12px}
+.kol-after-hero{padding-top:20px!important}
