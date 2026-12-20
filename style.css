@@ -296,3 +296,5 @@ body{line-height:1.6}
 .card h3 .h3-sub{line-height:1.5;margin:.35em 0 0}
 .card h3{margin-bottom:0}
 .card .more{margin-top:.6em;display:inline-block}
+/* bolder, easier reading text (owner, Dec 2026) */
+body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
