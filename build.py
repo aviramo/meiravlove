@@ -161,7 +161,7 @@ pages["index.html"] = ("ברוכים הבאים הביתה", "מרחבי ריפ�
 <p>בעבודתי אני משלבת חוכמה שמאנית עתיקה, ידע רוחני ותודעתי, רייקי, צלילים ותדרים מרפאים, קול ותנועה, לצד תהליכי ליווי ואימון זוגי, ויוצרת מרחבים המאפשרים להשתחרר מהמוכר, להתחבר לעצמנו ולהיזכר במהות האמיתית שלנו.</p>
 <p class="home-close"><span dir="ltr" style="white-space:nowrap">We are here to remember ❤️</span><br>ברוכים הבאים הביתה 🌿</p>
 <p class="cta"><a class="btn" href="#gates">בואו להכיר את המרחבים שלי</a> <a class="btn ghost" href="story.html">להכיר את הסיפור שלי</a></p></div></section>
-<section class="sec" id="gates"><div class="wrap"><h2 class="c">העולמות של העשייה שלי</h2><p class="lead c gates-sub">אלה העולמות שמרכיבים את העשייה שלי</p><div class="grid4">{cards}</div></div></section>
+<section class="sec" id="gates"><div class="wrap"><h2 class="c">העולמות של העשייה שלי</h2><div class="grid4">{cards}</div></div></section>
 <section class="sec alt"><div class="wrap two">
 {slot("mishkan-home.jpg","המרחב החדש ברעננה","4/3")}
 <div><p class="kicker">המשכן</p><h2>"ועשו לי מקדש ושכנתי בתוככם"</h2>
