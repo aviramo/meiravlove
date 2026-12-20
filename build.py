@@ -158,7 +158,7 @@ pages["index.html"] = ("ברוכים הבאים הביתה", "מרחבי ריפ�
 <p>לצאת מהאוטומט, להשתחרר מתבניות ישנות, להרחיב את התודעה ולבחור בחיים מתוך חופש, מודעות ואהבה.</p>
 <p>אני מירב מאור, אשת רפואה שמאנית, מורת דרך רוחנית ומאמנת זוגית, מלווה תהליכים אישיים וזוגיים.</p>
 <p>בעבודתי אני משלבת חוכמה שמאנית עתיקה, ידע רוחני ותודעתי, רייקי, צלילים ותדרים מרפאים, קול ותנועה, לצד תהליכי ליווי ואימון זוגי, ויוצרת מרחבים המאפשרים להשתחרר מהמוכר, להתחבר לעצמנו ולהיזכר במהות האמיתית שלנו.</p>
-<p class="home-close"><span dir="ltr" style="white-space:nowrap">We are here to remember ❤️</span><br>ברוכים הבאים הביתה 🌿</p>
+<p class="home-close"><span class="hc-en" dir="ltr">We are here to remember</span>ברוכים הבאים הביתה 🌿</p>
 <p class="cta"><a class="btn" href="#gates">בואו להכיר את המרחבים שלי</a> <a class="btn ghost" href="story.html">להכיר את הסיפור שלי</a></p></div></section>
 <section class="sec" id="gates"><div class="wrap"><h2 class="c">העולמות של העשייה שלי</h2><div class="grid4">{cards}</div></div></section>
 <section class="sec alt"><div class="wrap two">

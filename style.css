@@ -281,3 +281,4 @@ strong,b{color:var(--rose-d);font-weight:700}
 .card h3 .h3-sub{color:inherit}
 .soon{margin-top:1.4em;padding:1.1em 1.3em;border:1px solid var(--line);border-radius:22px;background:var(--blush);text-align:center}
 .soon h3{margin:.1em 0 .2em}.soon p{margin:.2em 0}
+.home-close{text-align:center}.home-close .hc-en{display:block;text-align:center}
