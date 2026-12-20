@@ -299,3 +299,13 @@ body{line-height:1.6}
 /* bolder, easier reading text (owner, Dec 2026) */
 body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .card p,.card h3 .h3-sub{max-width:22em;margin-inline:auto;text-align:center;text-wrap:balance}
+/* even vertical rhythm on the home page (owner, Dec 2026): one gap inside blocks, one gap between blocks */
+.intro{padding:56px 0 64px!important}
+.intro .wrap>*{margin:0 auto 22px!important}
+.intro .wrap>*:last-child{margin-bottom:0!important}
+.intro .lead::after{display:none}
+.intro .home-close{padding:22px 0!important}
+.intro .home-tag::before{margin:0 auto 22px!important}
+.sec{padding-top:64px!important;padding-bottom:64px!important}
+#gates h2{margin-bottom:22px}
+#gates .grid4{gap:64px!important}
