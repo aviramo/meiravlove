@@ -365,3 +365,10 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 @media(max-width:860px){.vgrid{grid-template-columns:1fr 1fr;max-width:none;gap:16px}.vcell:last-child{grid-column:1/-1;max-width:60%;justify-self:center}.vcell video{border-radius:120px 120px 70px 70px}.vcell:nth-child(2) video{border-radius:90px}}
 .vcell video,.vcell:nth-child(2) video{border-radius:220px 220px 44px 44px}
 @media(max-width:860px){.vcell video,.vcell:nth-child(2) video{border-radius:140px 140px 36px 36px}}
+/* videos in the same organic frames as the photos (owner, Dec 2026) */
+.vcell video{aspect-ratio:4/5}
+.vcell:nth-child(1) video{border-radius:var(--egg)}
+.vcell:nth-child(2) video{border-radius:var(--petal)}
+.vcell:nth-child(3) video{border-radius:var(--blob)}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr;max-width:340px;margin-inline:auto;gap:26px}.vcell:last-child{grid-column:auto;max-width:none}
+.vcell:nth-child(1) video{border-radius:var(--egg)}.vcell:nth-child(2) video{border-radius:var(--petal)}.vcell:nth-child(3) video{border-radius:var(--blob)}}
