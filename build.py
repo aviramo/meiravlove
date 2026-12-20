@@ -112,8 +112,8 @@ def reg_block(name):
 <p>רוצים להצטרף? אפשר להירשם ולשלם כאן, בכמה צעדים קצרים.</p>
 <p class="cta"><button class="btn" type="button" data-reg="{_html.escape(name)}" data-opts="{_html.escape(opts)}">להרשמה</button></p></div></section>'''
 
-def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note=""):
-    body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], "מרחב")
+def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב"):
+    body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], kicker)
     body += f'''<section class="sec"><div class="wrap two">
 <div><h2>על המרחב</h2><p>{intro}</p><h3>{heading}</h3>{bullets(items)}{extra}</div>
 {slot(imgs[1][0], imgs[1][1], "4/5")}
@@ -229,7 +229,7 @@ pages["kol-hanshama.html"] = ("קול הנשמה", "קול הנשמה: מסע ב
  space_page("", "קול הנשמה", "מסע בצלילים ובתדרים מרפאים",
  "יש דברים שהמילים לא תמיד יודעות לומר. דרך הצליל, הנשימה, הקול והשקט, אנחנו יכולים להקשיב פנימה ולפגוש מקומות בתוכנו שמבקשים תשומת לב. קול הנשמה הוא מרחב של צלילים מרפאים, מעגלי שירה, עבודה קולית ומסעות חווייתיים המשלבים הקשבה, נוכחות וחיבור פנימי.",
  ["סאונד הילינג","מעגלי שירה ושירה שמאנית","עבודה קולית וביטוי דרך הקול","קערות קריסטל, קערות טיבטיות, גונג וכלי נגינה נוספים","מסעות בצלילים ובתדרים","מפגשים קבוצתיים ואישיים, בהתאם לשירותים המוצעים"], "מה כולל המרחב", "",
- [("kol-hero.jpg","מירב עם קערות/גונג"),("kol-1.jpg","כלי נגינה"),("kol-2.jpg","מעגל שירה"),("kol-3.jpg","קערות קריסטל"),("kol-4.jpg","גונג")]))
+ [("kol-hero.jpg","מירב עם קערות/גונג"),("kol-1.jpg","כלי נגינה"),("kol-2.jpg","מעגל שירה"),("kol-3.jpg","קערות קריסטל"),("kol-4.jpg","גונג")], kicker="&nbsp;"))
 
 pages["derech-haahava.html"] = ("דרך האהבה", "דרך האהבה: מפגשי היכרות, סדנאות ותהליכי התפתחות לפנויים ולפנויות.", "derech-haahava.html",
  space_page("", "דרך האהבה", "הדרך לחיבור מתחילה בתוכנו",
