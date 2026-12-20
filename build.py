@@ -226,8 +226,8 @@ pages["livui.html"] = ("ליווי והכוונה רוחנית", "ליווי ו�
  [("gate-livui.jpg","מירב בטבע"),("livui-1.jpg","ליווי אישי"),("livui-2.jpg","תמונה מהטבע"),("livui-3.jpg","מפגש"),("livui-4.jpg","רגע של שקט")]))
 
 WA = "https://wa.me/972503854445"
-kol_body = f'''<section class="hero"><div class="wrap hero-in">
-<div class="hero-txt"><p class="kicker">&nbsp;</p><h1>קול הנשמה</h1><p class="lead">מסע בצלילים ובתדרים מרפאים</p>
+kol_body = f'''<section class="hero kol-hero"><div class="wrap hero-in">
+<div class="hero-txt"><h1>קול הנשמה</h1><p class="lead">מסע בצלילים ובתדרים מרפאים</p>
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לפרטים ותיאום</a></p></div>
 <div class="hero-vid"><video src="images/kol-hero.mp4" poster="images/kol-hero-poster.jpg" autoplay muted loop playsinline preload="auto" onclick="this.muted=!this.muted" title="לחיצה להפעלת הקול"></video><p class="vid-hint">לחיצה על הסרטון מפעילה את הקול 🔈</p></div>
 </div></section>
