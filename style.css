@@ -279,3 +279,5 @@ strong,b{color:var(--rose-d);font-weight:700}
 /* wine-rose accent for the small lines above titles (owner, Dec 2026) */
 .kicker,.intro .kicker,.home-tag{color:#9e2a4b}
 .card h3 .h3-sub{color:inherit}
+.soon{margin-top:1.4em;padding:1.1em 1.3em;border:1px solid var(--line);border-radius:22px;background:var(--blush);text-align:center}
+.soon h3{margin:.1em 0 .2em}.soon p{margin:.2em 0}
