@@ -112,8 +112,8 @@ def reg_block(name):
 <p>רוצים להצטרף? אפשר להירשם ולשלם כאן, בכמה צעדים קצרים.</p>
 <p class="cta"><button class="btn" type="button" data-reg="{_html.escape(name)}" data-opts="{_html.escape(opts)}">להרשמה</button></p></div></section>'''
 
-def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב"):
-    body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], kicker)
+def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב", pre=""):
+    body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], kicker) + pre
     body += f'''<section class="sec"><div class="wrap two">
 <div><h2>על המרחב</h2><p>{intro}</p><h3>{heading}</h3>{bullets(items)}{extra}</div>
 {slot(imgs[1][0], imgs[1][1], "4/5")}
@@ -282,7 +282,7 @@ pages["veahavat-lach.html"] = ("ואהבת לך", "ואהבת לך, המרחב �
   "<b>טקסים שמאניים ומסעות נשיים</b>"],
  "מה יש במרחב הנשי",
  '<div class="soon"><p class="kicker">הקרוב</p><h3>חגיגת לבנה מלאה יחד</h3><p dir="ltr">Full Moon Celebration</p><p class="draft">[יושלם: תאריך, שעה ומקום]</p></div>',
- [("veahavat-hero.jpg","תמונה נשית"),("veahavat-1.jpg","מעגל נשים"),("veahavat-2.jpg","בת מצווה (מקום לסרטון)"),("veahavat-3.jpg","ריטריט"),("veahavat-4.jpg","טקס")]))
+ [("veahavat-hero.jpg","תמונה נשית"),("veahavat-1.jpg","מעגל נשים"),("veahavat-2.jpg","בת מצווה (מקום לסרטון)"),("veahavat-3.jpg","ריטריט"),("veahavat-4.jpg","טקס")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/veahavat-video.mp4" poster="images/veahavat-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>'))
 
 # ---------------- EVENTS ----------------
 spaces_filter = ["הכול","קול הנשמה","ליווי והכוונה רוחנית","המשכן","דרך האהבה","בחזרה לאהבה","ואהבת לך","ריטריטים וטקסים"]
