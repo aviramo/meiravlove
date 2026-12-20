@@ -288,3 +288,4 @@ strong,b{color:var(--rose-d);font-weight:700}
 /* card sub-line reads with the description: same color and size (owner, Dec 2026) */
 .card h3 .h3-sub{color:var(--ink);font-family:var(--sans);font-size:var(--t4);font-weight:400;margin:.5em 0 0}
 .card h3:has(.h3-sub)+p{margin-top:.2em}
+.home-close .hc-en{white-space:nowrap;font-weight:400;letter-spacing:-.01em}
