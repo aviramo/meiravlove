@@ -242,7 +242,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p>רפואת צלילים עתיקה, בחוויה שכל אחת ואחד יכולים להתחבר אליה.</p>
 <p><b>לא צריך ניסיון, רק להגיע, לשכב, להרפות ולהיות 🌿</b></p>
 </div>
-<figure class="cap-fig"><figure class="slot vid" style="--ratio:9/16"><video src="images/kol-group.mp4" poster="images/kol-group-poster.jpg" autoplay muted loop playsinline preload="metadata" onclick="this.muted=!this.muted" title="לחיצה להפעלת הקול"></video></figure><figcaption>סשן קבוצתי<small>לחיצה על הסרטון מפעילה את הקול 🔈</small></figcaption></figure>
+{slot("kol-sing.jpg", "מירב שרה", "1/1")}
 </div></section>
 <section class="sec"><div class="wrap"><h2 class="c">אפשרויות המפגש</h2>
 <div class="kinds">
@@ -260,7 +260,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לשליחת הודעה בוואטסאפ</a></p>
 </div></section>
 <section class="sec"><div class="wrap"><h2 class="c">מהמפגשים</h2>
-<div class="grid3">{slot("kol-2.jpg", "מעגל", "1/1")}{slot("kol-3.jpg", "קערות קריסטל", "1/1")}{slot("kol-4.jpg", "גונג", "1/1")}</div></div></section>'''
+<div class="vgrid"><figure class="vcell"><video src="images/kol-drum.mp4" poster="images/kol-drum-poster.jpg" controls playsinline preload="metadata"></video><figcaption>מסע תוף ושירת נשמה</figcaption></figure><figure class="vcell"><video src="images/kol-personal.mp4" poster="images/kol-personal-poster.jpg" controls playsinline preload="metadata"></video><figcaption>סשן אישי</figcaption></figure><figure class="vcell"><video src="images/kol-group.mp4" poster="images/kol-group-poster.jpg" controls playsinline preload="metadata"></video><figcaption>סשן קבוצתי</figcaption></figure></div><div class="grid3">{slot("kol-2.jpg", "מעגל", "1/1")}{slot("kol-3.jpg", "קערות קריסטל", "1/1")}{slot("kol-4.jpg", "גונג", "1/1")}</div></div></section>'''
 pages["kol-hanshama.html"] = ("קול הנשמה", "קול הנשמה: מסע בצלילים ובתדרים מרפאים. תרפיית צלילים ורטטים חיים, קערות טיבטיות וקריסטל, גונגים ושירת נשמה, ברעננה.", "kol-hanshama.html", kol_body)
 
 pages["derech-haahava.html"] = ("דרך האהבה", "דרך האהבה: מרחב להיכרויות, חיבורים ויצירת זוגיות. מפגשי היכרות, אירועים חברתיים, ליווי וסדנאות לפנויים ולפנויות.", "derech-haahava.html",
