@@ -242,13 +242,13 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p>רפואת צלילים עתיקה, בחוויה שכל אחת ואחד יכולים להתחבר אליה.</p>
 <p><b>לא צריך ניסיון, רק להגיע, לשכב, להרפות ולהיות 🌿</b></p>
 </div>
-<figure class="cap-fig">{slot("kol-1.jpg", "סשן קבוצתי", "4/5")}<figcaption>סשן קבוצתי</figcaption></figure>
+<figure class="cap-fig"><figure class="slot vid" style="--ratio:9/16"><video src="images/kol-group.mp4" poster="images/kol-group-poster.jpg" autoplay muted loop playsinline preload="metadata" onclick="this.muted=!this.muted" title="לחיצה להפעלת הקול"></video></figure><figcaption>סשן קבוצתי<small>לחיצה על הסרטון מפעילה את הקול 🔈</small></figcaption></figure>
 </div></section>
 <section class="sec"><div class="wrap"><h2 class="c">אפשרויות המפגש</h2>
 <div class="kinds">
 <div class="kind"><h3>מפגש אישי</h3><p class="kind-sub">אחד על אחד</p><p>מסע צלילים אישי, כולו בשבילך, בקצב שלך ובהתאם למה שאת או אתה צריכים באותו רגע.</p></div>
 <div class="kind"><img class="kind-img" src="images/mikdash-flyer.jpg" alt="מקדש הלב, טקס זוגי לפתיחת הלב" loading="lazy"><h3>מקדש הלב 🌹</h3><p class="kind-sub">לזוגות</p><p class="kind-quote">להיזכר כמה קסם יש ברגע הזה שבו שני אנשים עוצרים את מרוץ החיים, מניחים את העולם בחוץ ופשוט מתמסרים לרגע של יחד 🤍</p><p>טקס זוגי לפתיחת הלב, העמקת החיבור והקרבה.</p><p>נפתח בטקס קקאו ונמשיך במסע של צלילים חיים, תדרים מרפאים, שירת נשמה ורייקי עדין.</p><p>מרחב אינטימי ומיוחד לעצור, להתקרב ולפגוש זה את זו מחדש.</p><p class="kind-note">משך המפגש: שעה וחצי עד שעתיים</p></div>
-<div class="kind"><h3>קבוצות קטנות</h3><p class="kind-sub">10 עד 15 משתתפים</p><p>מסע צלילים משותף במעגל אינטימי, שבו כל אחת ואחד מקבלים מקום להרפות, לנוח ולהתחדש.</p></div>
+<div class="kind"><img class="kind-img" src="images/kol-1.jpg" alt="חדר מוכן לסשן קבוצתי" loading="lazy"><h3>קבוצות קטנות</h3><p class="kind-sub">10 עד 15 משתתפים</p><p>מסע צלילים משותף במעגל אינטימי, שבו כל אחת ואחד מקבלים מקום להרפות, לנוח ולהתחדש.</p></div>
 </div></div></section>
 <section class="sec alt"><div class="wrap narrow c kol-info">
 <p class="kol-where">📍 רעננה</p>
