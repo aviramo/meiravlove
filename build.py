@@ -134,13 +134,17 @@ def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note=""):
 pages = {}
 
 # ---------------- HOME ----------------
-gates = [("kol-hanshama.html","קול הנשמה<span class=\"spark\">✨</span><span class=\"h3-sub\">מסע של ריפוי, רוגע והתחדשות</span>","צלילים ותדרים מרפאים, שירת נשמה חיה, רייקי עדין ורפואות שמאניות עתיקות יוצרים חוויה עמוקה של הרפיה, שחרור ואיזון הגוף, הנפש והתודעה.","gate-kol.jpg","צלילים וכלי נגינה"),
- ("livui.html","ליווי והכוונה רוחנית","ליווי בתהליכי התעוררות ושינוי תודעתי, להשתחרר מדפוסים ישנים ולבחור בדרך חדשה.","gate-livui.jpg","ליווי רוחני"),
- ("veahavat-lach.html","ואהבת לך<span class=\"h3-sub\">המרחב הנשי 🌹</span>","העוטף והמחבק שכל אישה זקוקה לו.<br>כל מה שיכול לתמוך בך ולקרב אותך עוד קצת לעצמך.","gate-veahavat.jpg","מסע נשי"),
- ("bechazara-leahava.html","בחזרה לאהבה","ליווי ואימון זוגי, למצוא מחדש את הדרך זה אל זו, ולחזור יחד אל האהבה, אל הקרבה ואל החיבור.","gate-bechazara.jpg","זוגיות וחיבור"),
- ("derech-haahava.html","דרך האהבה","היכרויות וחיבורים אמיתיים בדרך ליצירת זוגיות.","gate-derech.jpg","מפגש היכרות"),
+# Card descriptions: " | " marks a phrase; lines only break between phrases so the text reads cleanly.
+gates = [("kol-hanshama.html","קול הנשמה<span class=\"spark\">✨</span><span class=\"h3-sub\">מסע של ריפוי, רוגע והתחדשות</span>","צלילים ותדרים מרפאים, | שירת נשמה חיה, | רייקי עדין ורפואות שמאניות עתיקות | יוצרים חוויה עמוקה של הרפיה, | שחרור ואיזון | הגוף, הנפש והתודעה.","gate-kol.jpg","צלילים וכלי נגינה"),
+ ("livui.html","ליווי והכוונה רוחנית","ליווי בתהליכי התעוררות | ושינוי תודעתי, | להשתחרר מדפוסים ישנים | ולבחור בדרך חדשה.","gate-livui.jpg","ליווי רוחני"),
+ ("veahavat-lach.html","ואהבת לך<span class=\"h3-sub\">המרחב הנשי 🌹</span>","העוטף והמחבק | שכל אישה זקוקה לו.<br>כל מה שיכול לתמוך בך | ולקרב אותך עוד קצת לעצמך.","gate-veahavat.jpg","מסע נשי"),
+ ("bechazara-leahava.html","בחזרה לאהבה","ליווי ואימון זוגי, | למצוא מחדש את הדרך זה אל זו, | ולחזור יחד אל האהבה, | אל הקרבה ואל החיבור.","gate-bechazara.jpg","זוגיות וחיבור"),
+ ("derech-haahava.html","דרך האהבה","היכרויות וחיבורים אמיתיים | בדרך ליצירת זוגיות.","gate-derech.jpg","מפגש היכרות"),
  ("","ALOHA","קהילת אלוהה 🌺<br>רוח • אהבה • חיבורים.","gate-aloha.jpg","קהילת אלוהה")]
+def phrases(d):
+    return "<br>".join(" ".join(f'<span class="ph">{x.strip()}</span>' for x in line.split("|")) for line in d.split("<br>"))
 def gate_card(h,n,d,img,lab):
+    d = phrases(d)
     if h:
         return f'<a class="card" href="{h}">{slot(img, lab, "4/5")}<h3>{n}</h3><p>{d}</p><span class="more">להיכנס למרחב ←</span></a>'
     return f'<div class="card">{slot(img, lab, "4/5")}<h3>{n}</h3><p>{d}</p></div>'

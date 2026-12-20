@@ -309,3 +309,8 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .sec{padding-top:64px!important;padding-bottom:64px!important}
 #gates h2{margin-bottom:22px}
 #gates .grid4{gap:64px!important}
+/* card: title, a clear space, then the text; lines break only between phrases (owner, Dec 2026) */
+.card p .ph{display:inline-block}
+.card p{text-wrap:wrap;max-width:24em}
+.card h3+p{margin-top:16px!important}
+.card h3:has(.h3-sub)+p{margin-top:16px!important}
