@@ -112,8 +112,8 @@ def reg_block(name):
 <p>רוצים להצטרף? אפשר להירשם ולשלם כאן, בכמה צעדים קצרים.</p>
 <p class="cta"><button class="btn" type="button" data-reg="{_html.escape(name)}" data-opts="{_html.escape(opts)}">להרשמה</button></p></div></section>'''
 
-def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב", pre="", gallery=None, gallery_top=""):
-    body = hero(name, f"{tagline}", imgs[0][0], imgs[0][1], kicker) + pre
+def space_page(fn, name, tagline, intro, items, heading, extra, imgs, note="", kicker="מרחב", pre="", gallery=None, gallery_top="", h1=None):
+    body = hero(h1 or name, f"{tagline}", imgs[0][0], imgs[0][1], kicker) + pre
     body += f'''<section class="sec"><div class="wrap two">
 <div><h2>על המרחב</h2><p>{intro}</p><h3>{heading}</h3>{bullets(items)}{extra}</div>
 {slot(imgs[1][0], imgs[1][1], "4/5")}
@@ -260,11 +260,11 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <div class="grid3">{slot("kol-2.jpg", "מעגל", "1/1")}{slot("kol-3.jpg", "קערות קריסטל", "1/1")}{slot("kol-4.jpg", "גונג", "1/1")}</div></div></section>'''
 pages["kol-hanshama.html"] = ("קול הנשמה", "קול הנשמה: מסע בצלילים ובתדרים מרפאים. תרפיית צלילים ורטטים חיים, קערות טיבטיות וקריסטל, גונגים ושירת נשמה, ברעננה.", "kol-hanshama.html", kol_body)
 
-pages["derech-haahava.html"] = ("דרך האהבה", "דרך האהבה: מפגשי היכרות, סדנאות ותהליכי התפתחות לפנויים ולפנויות.", "derech-haahava.html",
- space_page("", "דרך האהבה", "הדרך לחיבור מתחילה בתוכנו",
- "דרך האהבה היא מרחב לפנויים ולפנויות המבקשים להכיר, להתפתח, לפתוח את הלב וליצור חיבורים משמעותיים. הוא משלב בין היכרות עם אחרים לבין היכרות עמוקה יותר עם עצמנו. המרחב אינו רק שירות היכרויות אלא גם מרחב של התפתחות וקהילה.",
- ["מפגשי היכרות לפנויים ולפנויות","יצירת חיבורים והיכרויות","סדנאות בנושא אהבה, קשר ותקשורת","תהליכי התפתחות אישית בהקשר של זוגיות","מפגשי קהילה וחוויות משותפות","תוכן מעשי על גבולות, תקשורת והיכרות עצמית"], "מה כולל המרחב", "",
- [("derech-hero.jpg","מפגש חם של אנשים"),("derech-1.jpg","חיבור וקשר"),("derech-2.jpg","סדנה"),("derech-3.jpg","מעגל"),("derech-4.jpg","קהילה")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/derech-video.mp4" poster="images/derech-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>', gallery=[("derech-g%d.jpg" % i, "מהמפגשים") for i in range(1,6)]+[("derech-2.jpg","מעגל")]))
+pages["derech-haahava.html"] = ("דרך האהבה", "דרך האהבה: מרחב להיכרויות, חיבורים ויצירת זוגיות. מפגשי היכרות, אירועים חברתיים, ליווי וסדנאות לפנויים ולפנויות.", "derech-haahava.html",
+ space_page("", "דרך האהבה", "מרחב להיכרויות, חיבורים ויצירת זוגיות",
+ "דרך האהבה נולדה מתוך האמונה שאהבה היא דרך, ושמפגש אנושי אמיתי יכול לפתוח דלת לחיבור עמוק ומשמעותי.</p><p>זהו מרחב המאפשר לאנשים להכיר, ליצור חיבורים חדשים ולפתוח את הלב לאפשרות של זוגיות ואהבה.",
+ ["מפגשי היכרות וחיבורים לפנויים ולפנויות","אירועים חברתיים ומפגשים ליצירת היכרויות","תהליכי היכרות וליווי בדרך למציאת זוגיות","סדנאות בנושא אהבה, זוגיות ותקשורת מקרבת","מרחבים להתפתחות אישית ולהעמקת ההיכרות עם עצמנו ועם האחר","קהילה של אנשים המבקשים להכניס יותר אהבה לחייהם"], "מה כולל המרחב?", "",
+ [("derech-hero.jpg","מפגש חם של אנשים"),("derech-1.jpg","חיבור וקשר"),("derech-2.jpg","סדנה"),("derech-3.jpg","מעגל"),("derech-4.jpg","קהילה")], pre='<section class="sec"><div class="wrap narrow c"><div class="reel"><video src="images/derech-video.mp4" poster="images/derech-video-poster.jpg" controls playsinline preload="metadata"></video></div></div></section>', gallery=[("derech-g%d.jpg" % i, "מהמפגשים") for i in range(1,6)]+[("derech-2.jpg","מעגל")], h1="דרך האהבה ❤️"))
 
 pages["bechazara-leahava.html"] = ("בחזרה לאהבה", "בחזרה לאהבה: ליווי ואימון זוגי, תקשורת, אינטימיות וסדנאות לזוגות.", "bechazara-leahava.html",
  space_page("", "בחזרה לאהבה", "למצוא מחדש את הדרך זה אל זו",
