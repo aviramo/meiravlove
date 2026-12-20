@@ -229,7 +229,7 @@ WA = "https://wa.me/972503854445"
 kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <div class="hero-txt"><p class="kicker">&nbsp;</p><h1>קול הנשמה</h1><p class="lead">מסע בצלילים ובתדרים מרפאים</p>
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לפרטים ותיאום</a></p></div>
-{slot("kol-hero.jpg", "מירב עם קערות וגונג", "4/5", "hero-img")}
+<div class="hero-vid"><video src="images/kol-hero.mp4" poster="images/kol-hero-poster.jpg" autoplay muted loop playsinline preload="auto" onclick="this.muted=!this.muted" title="לחיצה להפעלת הקול"></video><p class="vid-hint">לחיצה על הסרטון מפעילה את הקול 🔈</p></div>
 </div></section>
 <section class="sec"><div class="wrap two">
 <div class="kol-text">
