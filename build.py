@@ -139,7 +139,7 @@ gates = [("kol-hanshama.html","קול הנשמה<span class=\"spark\">✨</span>
  ("livui.html","ליווי והכוונה רוחנית","ליווי בתהליכי התעוררות | ושינוי תודעתי, | להשתחרר מדפוסים ישנים | ולבחור בדרך חדשה.","gate-livui.jpg","ליווי רוחני"),
  ("veahavat-lach.html","ואהבת לך<span class=\"h3-sub\">המרחב הנשי 🌹</span>","העוטף והמחבק | שכל אישה זקוקה לו.<br>כל מה שיכול לתמוך בך | ולקרב אותך עוד קצת לעצמך.","gate-veahavat.jpg","מסע נשי"),
  ("bechazara-leahava.html","בחזרה לאהבה<span class=\"spark\">❤️</span><span class=\"h3-sub\">ליווי ואימון זוגי | זוגיות מעשית</span>","להעמקת הקשר, | חידוש הקרבה והאינטימיות, | פיתוח תקשורת מקרבת | ורכישת כלים מעשיים | ליצירת זוגיות מיטיבה ומחוברת.","gate-bechazara.jpg","זוגיות וחיבור"),
- ("derech-haahava.html","דרך האהבה","היכרויות וחיבורים אמיתיים | בדרך ליצירת זוגיות.","gate-derech.jpg","מפגש היכרות"),
+ ("derech-haahava.html","דרך האהבה","היכרויות וחיבורים אמיתיים | בדרך ליצירת זוגיות בריאה.","gate-derech.jpg","מפגש היכרות"),
  ("","ALOHA","קהילת אלוהה 🌺<br>רוח • אהבה • חיבורים.","gate-aloha.jpg","קהילת אלוהה")]
 def phrases(d):
     return "<br>".join(" ".join(f'<span class="ph">{x.strip()}</span>' for x in line.split("|")) for line in d.split("<br>"))
