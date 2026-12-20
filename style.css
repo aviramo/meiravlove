@@ -314,3 +314,9 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .card p{text-wrap:wrap;max-width:24em}
 .card h3+p{margin-top:16px!important}
 .card h3:has(.h3-sub)+p{margin-top:16px!important}
+.kol-text h2{margin-bottom:.3em}
+.kol-text .lead{margin-bottom:1em}
+.kol-text p{margin:0 0 .9em}
+.kol-info p{margin:0 0 .5em}
+.kol-info .kol-where,.kol-info .kol-kinds{font-weight:600;color:var(--rose-d)}
+.kol-info h2{margin:.6em 0 .4em}
