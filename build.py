@@ -259,7 +259,7 @@ kol_body = f'''<section class="hero"><div class="wrap hero-in">
 <p>לפרטים ותיאום, שלחו לי הודעה 🤍</p>
 <p class="cta"><a class="btn" href="{WA}" target="_blank" rel="noopener">לשליחת הודעה בוואטסאפ</a></p>
 </div></section>
-<section class="sec"><div class="wrap"><h2 class="c">מהמפגשים</h2>
+<section class="sec"><div class="wrap"><h2 class="c">טעימה מהמפגשים שלנו</h2>
 <div class="vgrid"><figure class="vcell"><video src="images/kol-drum.mp4" poster="images/kol-drum-poster.jpg" controls playsinline preload="metadata"></video><figcaption>מסע תוף ושירת נשמה</figcaption></figure><figure class="vcell"><video src="images/kol-personal.mp4" poster="images/kol-personal-poster.jpg" controls playsinline preload="metadata"></video><figcaption>סשן אישי</figcaption></figure><figure class="vcell"><video src="images/kol-group.mp4" poster="images/kol-group-poster.jpg" controls playsinline preload="metadata"></video><figcaption>סשן קבוצתי</figcaption></figure></div><div class="grid3">{slot("kol-2.jpg", "מעגל", "1/1")}{slot("kol-3.jpg", "קערות קריסטל", "1/1")}{slot("kol-4.jpg", "גונג", "1/1")}</div></div></section>'''
 pages["kol-hanshama.html"] = ("קול הנשמה", "קול הנשמה: מסע בצלילים ובתדרים מרפאים. תרפיית צלילים ורטטים חיים, קערות טיבטיות וקריסטל, גונגים ושירת נשמה, ברעננה.", "kol-hanshama.html", kol_body)
 
