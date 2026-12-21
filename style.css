@@ -411,3 +411,7 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .story-hello{margin-bottom:0}
 .story-head h1{line-height:1.1}
 .story-first{padding-top:22px!important}
+.story-head h1{margin:0 0 .1em}
+.story-head .story-hello{margin:0}
+.story-close .story-final+.story-final{margin-top:.6em}
+.story-sign{font-family:var(--serif);font-size:var(--t3);color:var(--plum);margin-top:1.2em;line-height:1.5}
