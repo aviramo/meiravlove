@@ -209,8 +209,9 @@ pages["story.html"] = ("הסיפור שלי", "נעים מאוד, אני מיר�
 <div class="stack">{slot("story-2.jpg","תמונה עם כלי נגינה","4/5")}</div>
 </div></section>
 <section class="sec"><div class="wrap narrow c story-close">
-<p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי.</p>
-<p class="story-final">לא לחפש את האהבה. להתקלף אליה. לחיות מתוכה.</p>
+<p class="lead">אני מאמינה שכולנו כאן כדי להיזכר.</p>
+<p>להיזכר מי אנחנו מעבר לסיפורים שסיפרנו לעצמנו, מעבר לפחדים ולדפוסים שירשנו, ולגלות מחדש את הכוח לחיות מתוך אהבה.</p>
+<p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי הכי חזק שקיים ביקום.</p>
 <p class="story-en" dir="ltr">We are here to remember.</p>
 <p class="story-sign">מחכה לפגוש אתכםן<br>באהבה,<br>מירב ❤️</p>
 </div></section>
