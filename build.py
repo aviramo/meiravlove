@@ -217,6 +217,7 @@ pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאו
 <p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי הכי חזק שקיים ביקום.</p>
 <p class="story-en" dir="ltr">We are here to remember.</p>
 </div></section>
+<section class="sec alt"><div class="wrap"><h2 class="c">רגעים מהדרך</h2><div class="grid3">{slot("story-hands.jpg","ידיים במעגל","1/1")}{slot("kol-sing.jpg","שירת נשמה","1/1")}{slot("derech-g1.jpg","חיבוק קבוצתי","1/1")}{slot("story-mic.jpg","מירב בטבע","1/1")}{slot("veahavat-g1.jpg","חיבוק","1/1")}{slot("gate-livui.jpg","ליד האגם","1/1")}</div></div></section>
 <section class="cta-band"><div class="wrap"><h2>נשמח להכיר</h2><p class="cta"><a class="btn" href="contact.html">לפנייה אישית</a> <a class="btn ghost" href="events.html">למפגשים הקרובים</a></p></div></section>
 ''')
 
