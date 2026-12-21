@@ -187,7 +187,7 @@ pages["index.html"] = ("ברוכים הבאים הביתה", "מרחבי ריפ�
 # ---------------- STORY ----------------
 pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאור: אהבה היא הדרך. מורת דרך רוחנית, אשת רפואה שמאנית ומאמנת זוגית, מגשרת בין עולמות.", "story.html", f'''
 <section class="story-top"><div class="wrap">
-<img class="story-photo" src="images/story-hero.jpg" alt="מירב מאור">
+<img class="story-photo" src="images/story-top.jpg" alt="מירב מאור">
 <div class="story-head c"><p class="story-hello">נעים מאוד, אני מירב מאור</p><h1>הסיפור שלי ❤️</h1><p class="lead">אהבה היא הדרך</p></div>
 </div></section>
 <section class="sec"><div class="wrap two">
