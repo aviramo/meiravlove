@@ -415,3 +415,4 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .story-head .story-hello{margin:0}
 .story-close .story-final+.story-final{margin-top:.6em}
 .story-sign{font-family:var(--serif);font-size:var(--t3);color:var(--plum);margin-top:1.2em;line-height:1.5}
+.up-price{font-weight:700;color:var(--plum);margin:-4px 0 10px!important}
