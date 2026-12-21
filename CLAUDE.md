@@ -37,5 +37,5 @@ Published with GitHub Pages from the `main` branch (https://aviramo.github.io/me
 ## Known open items
 
 - The contact form does not send anything yet (needs a form service connected).
-- Final text for the personal story and the privacy policy.
+- Final text for the privacy policy. (The personal story text was given by the owner, Dec 2026.)
 - Real events with dates (the event cards are still samples).

@@ -387,3 +387,7 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .kol-hero h1{font-size:min(calc(var(--t1)*1.9),20vw);white-space:nowrap}
 @media(min-width:861px){.kol-hero{padding-top:70px!important}.kol-hero h1{font-size:calc(var(--t1)*1.5)}}
 .vcell figcaption small{display:block;font-weight:400;color:var(--ink);margin-top:4px;line-height:1.5}
+.story-text p{margin:0 0 1em}
+.story-close p{margin:0 0 .9em}
+.story-close .story-final{font-family:var(--serif);font-size:var(--t3);color:var(--plum);line-height:1.5;margin-top:1.2em}
+.story-close .story-en{font-family:var(--serif);font-size:var(--t3);color:#9e2a4b;margin-top:.6em}
