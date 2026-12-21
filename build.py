@@ -214,7 +214,7 @@ pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאו
 <section class="sec"><div class="wrap narrow c story-close">
 <p class="lead">אני מאמינה שכולנו כאן כדי להיזכר.</p>
 <p>להיזכר מי אנחנו מעבר לסיפורים שסיפרנו לעצמנו, מעבר לפחדים ולדפוסים שירשנו, ולגלות מחדש את הכוח לחיות מתוך אהבה.</p>
-<p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי.</p>
+<p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי הכי חזק שקיים ביקום.</p>
 <p class="story-en" dir="ltr">We are here to remember.</p>
 </div></section>
 <section class="cta-band"><div class="wrap"><h2>נשמח להכיר</h2><p class="cta"><a class="btn" href="contact.html">לפנייה אישית</a> <a class="btn ghost" href="events.html">למפגשים הקרובים</a></p></div></section>
