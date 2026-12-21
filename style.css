@@ -391,3 +391,17 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .story-close p{margin:0 0 .9em}
 .story-close .story-final{font-family:var(--serif);font-size:var(--t3);color:var(--plum);line-height:1.5;margin-top:1.2em}
 .story-close .story-en{font-family:var(--serif);font-size:var(--t3);color:#9e2a4b;margin-top:.6em}
+/* story page: big opening photo (owner, Dec 2026) */
+.hero:has(img[src*="story-hero"]) .slot,.hero:has(img[src*="story-hero"]) figure.slot{width:min(100%,560px)!important;max-width:none!important;margin-inline:auto}
+@media(max-width:860px){.hero:has(img[src*="story-hero"]) .slot{width:calc(100% + 16px)!important;margin-inline:-8px}}
+/* story page opening: big plain photo, no egg frame (owner, Dec 2026) */
+.story-top{padding:120px 0 10px}
+.story-photo{display:block;width:100%;max-width:640px;margin:0 auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 20px 60px rgba(92,67,24,.18)}
+.story-head{margin-top:22px}
+.story-head .kicker{margin:0 0 .2em}
+.story-head h1{margin:0}
+.story-head .lead{margin:.2em 0 0}
+@media(max-width:860px){.story-top{padding-top:110px}.story-photo{border-radius:22px}}
+.cta-band .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.story-hello{font-family:var(--serif);font-size:var(--t3);color:#9e2a4b;margin:0 0 .15em}
+@media(min-width:861px){.story-photo{max-width:min(640px,58vh)}}

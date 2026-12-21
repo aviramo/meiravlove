@@ -186,7 +186,10 @@ pages["index.html"] = ("ברוכים הבאים הביתה", "מרחבי ריפ�
 
 # ---------------- STORY ----------------
 pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאור: אהבה היא הדרך. מורת דרך רוחנית, אשת רפואה שמאנית ומאמנת זוגית, מגשרת בין עולמות.", "story.html", f'''
-{hero("הסיפור שלי ❤️","אהבה היא הדרך","story-hero.jpg","פורטרט טבעי של מירב","הכירו אותי")}
+<section class="story-top"><div class="wrap">
+<img class="story-photo" src="images/story-hero.jpg" alt="מירב מאור">
+<div class="story-head c"><p class="story-hello">נעים מאוד, אני מירב מאור</p><h1>הסיפור שלי ❤️</h1><p class="lead">אהבה היא הדרך</p></div>
+</div></section>
 <section class="sec"><div class="wrap two">
 <div class="story-text">
 <p>אני מאמינה שאהבה היא הרבה מעבר לרגש. היא כוח חיים, תדר ותודעה שאפשר לבחור לחיות מתוכם.</p>
@@ -214,7 +217,7 @@ pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאו
 <p class="story-final">כי אהבה היא לא רק היעד.<br>היא הדרך, היא הבחירה והיא כוח הריפוי.</p>
 <p class="story-en" dir="ltr">We are here to remember.</p>
 </div></section>
-<section class="cta-band"><div class="wrap"><h2>נשמח להכיר</h2><p><a class="btn" href="contact.html">בואו ניפגש</a></p></div></section>
+<section class="cta-band"><div class="wrap"><h2>נשמח להכיר</h2><p class="cta"><a class="btn" href="contact.html">לפנייה אישית</a> <a class="btn ghost" href="events.html">למפגשים הקרובים</a></p></div></section>
 ''')
 
 # ---------------- MISHKAN ----------------
