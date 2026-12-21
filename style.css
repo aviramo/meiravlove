@@ -405,3 +405,9 @@ body,.card p,.intro p:not([class]),.card h3 .h3-sub{font-weight:500}
 .cta-band .btn.ghost{background:transparent;color:#fff;border-color:#fff}
 .story-hello{font-family:var(--serif);font-size:var(--t3);color:#9e2a4b;margin:0 0 .15em}
 @media(min-width:861px){.story-photo{max-width:min(640px,58vh)}}
+/* story opening flows straight into the text (owner, Dec 2026) */
+.story-top{padding-bottom:0!important}
+.story-head{margin-top:16px}
+.story-hello{margin-bottom:0}
+.story-head h1{line-height:1.1}
+.story-first{padding-top:22px!important}

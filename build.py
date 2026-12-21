@@ -190,7 +190,7 @@ pages["story.html"] = ("הסיפור שלי", "הסיפור של מירב מאו
 <img class="story-photo" src="images/story-top.jpg" alt="מירב מאור">
 <div class="story-head c"><p class="story-hello">נעים מאוד, אני מירב מאור</p><h1>הסיפור שלי ❤️</h1><p class="lead">אהבה היא הדרך</p></div>
 </div></section>
-<section class="sec"><div class="wrap two">
+<section class="sec story-first"><div class="wrap two">
 <div class="story-text">
 <p>אני מאמינה שאהבה היא הרבה מעבר לרגש. היא כוח חיים, תדר ותודעה שאפשר לבחור לחיות מתוכם.</p>
 <p>אהבה היא כוח שיש בו יכולת לרפא, לחבר, לפתוח את הלב ולהאיר גם את המקומות החשוכים ביותר בתוכנו.</p>
